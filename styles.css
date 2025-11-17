@@ -1,0 +1,113 @@
+/* TODO: Make this responsive! */
+body {
+    background-color: cornsilk;
+}
+
+h1 {
+    border-top: 2px solid rosybrown;
+    border-bottom: 2px solid rosybrown;
+    padding: 8px 4px;
+    font-family: Baskerville Old Face, serif;
+    font-size: 2.0em;
+    color: #8d5152;
+    line-height: 1.5em;
+}
+
+img {
+    display: block;
+    width: 30%;
+}
+
+p {
+    margin: 30px;
+}
+
+footer {
+    font-weight: bold;
+    text-align: center;
+}
+
+/* style for moble devices */
+@media screen and (max-width:480px) {
+    img {
+        width: 100%;
+    }
+
+    .size2,
+    .size3 {
+        display: none;
+    }
+
+    h1 {
+        background-color: bisque;
+        border: 1px solid black;
+        display: flex;
+        justify-content: center;
+        font-size: 25px;
+        align-items: center;
+    }
+
+    p {
+        margin: 0;
+        line-height: 1.5;
+    }
+}
+
+/* style for tablet devices */
+@media screen and (min-width: 480px) and (max-width:960px) {
+    #sheet div {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    img {
+        width: 100%;
+    }
+
+    header {
+        display: flex;
+        justify-content: center;
+    }
+
+    h1 {
+        background-color: aliceblue;
+    }
+
+    p {
+        margin: large;
+    }
+}
+
+/* style for desktop devices */
+@media screen and (min-width:960px) {
+    #sheet {
+        background-color: #e28485;
+        margin-bottom: 20px;
+    }
+
+    #sheet h1 {
+        color: aliceblue;
+    }
+
+    article h1 {
+        background-color: aliceblue;
+    }
+
+    article div {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #sheet div {
+        display: grid;
+    }
+
+    #sheet div {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    img {
+        width: 100%;
+    }
+}
